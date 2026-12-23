@@ -1,0 +1,525 @@
+{
+  "model": "ollama/qwen3:4b",
+  "status": "started,success,success,success,success,success,success",
+  "model_config": {
+    "max_connections": 1,
+    "max_tokens": 2048,
+    "temperature": 0.0,
+    "seed": 42,
+    "extra_body": {
+      "reasoning": {
+        "effort": "none"
+      }
+    }
+  },
+  "overall": {
+    "samples": 30,
+    "tool_selection_accuracy": 0.0667,
+    "argument_accuracy": 0.0667,
+    "tool_execution_success": 0.0667,
+    "end_to_end_success": 0.0667,
+    "avg_latency_s": 151.45
+  },
+  "by_language": {
+    "en": {
+      "samples": 10,
+      "tool_selection_accuracy": 0.1,
+      "argument_accuracy": 0.1,
+      "tool_execution_success": 0.1,
+      "end_to_end_success": 0.1,
+      "avg_latency_s": 165.45
+    },
+    "ta": {
+      "samples": 10,
+      "tool_selection_accuracy": 0.1,
+      "argument_accuracy": 0.1,
+      "tool_execution_success": 0.1,
+      "end_to_end_success": 0.1,
+      "avg_latency_s": 146.41
+    },
+    "tanglish": {
+      "samples": 10,
+      "tool_selection_accuracy": 0.0,
+      "argument_accuracy": 0.0,
+      "tool_execution_success": 0.0,
+      "end_to_end_success": 0.0,
+      "avg_latency_s": 142.49
+    }
+  },
+  "failure_counts": {
+    "INCORRECT_FINAL_STATE": 21,
+    "INCORRECT_RESULT": 28,
+    "NO_TOOL_CALL": 28
+  },
+  "samples": [
+    {
+      "scenario_id": "T01_en",
+      "task_id": "T01",
+      "language": "en",
+      "tool_selection_ok": true,
+      "argument_ok": true,
+      "tool_exec_ok": true,
+      "end_to_end_ok": true,
+      "observed_tools": [
+        "query_sales"
+      ],
+      "failures": [],
+      "total_time_s": 163.65
+    },
+    {
+      "scenario_id": "T01_ta",
+      "task_id": "T01",
+      "language": "ta",
+      "tool_selection_ok": true,
+      "argument_ok": true,
+      "tool_exec_ok": true,
+      "end_to_end_ok": true,
+      "observed_tools": [
+        "query_sales"
+      ],
+      "failures": [],
+      "total_time_s": 173.12
+    },
+    {
+      "scenario_id": "T01_tanglish",
+      "task_id": "T01",
+      "language": "tanglish",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 160.78
+    },
+    {
+      "scenario_id": "T02_en",
+      "task_id": "T02",
+      "language": "en",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_FINAL_STATE",
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 196.62
+    },
+    {
+      "scenario_id": "T02_ta",
+      "task_id": "T02",
+      "language": "ta",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_FINAL_STATE",
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 159.54
+    },
+    {
+      "scenario_id": "T02_tanglish",
+      "task_id": "T02",
+      "language": "tanglish",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_FINAL_STATE",
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 149.96
+    },
+    {
+      "scenario_id": "T03_en",
+      "task_id": "T03",
+      "language": "en",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_FINAL_STATE",
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 178.82
+    },
+    {
+      "scenario_id": "T03_ta",
+      "task_id": "T03",
+      "language": "ta",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_FINAL_STATE",
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 211.1
+    },
+    {
+      "scenario_id": "T03_tanglish",
+      "task_id": "T03",
+      "language": "tanglish",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_FINAL_STATE",
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 136.92
+    },
+    {
+      "scenario_id": "T04_en",
+      "task_id": "T04",
+      "language": "en",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_FINAL_STATE",
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 164.56
+    },
+    {
+      "scenario_id": "T04_ta",
+      "task_id": "T04",
+      "language": "ta",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_FINAL_STATE",
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 139.86
+    },
+    {
+      "scenario_id": "T04_tanglish",
+      "task_id": "T04",
+      "language": "tanglish",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_FINAL_STATE",
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 117.25
+    },
+    {
+      "scenario_id": "T05_en",
+      "task_id": "T05",
+      "language": "en",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 214.45
+    },
+    {
+      "scenario_id": "T05_ta",
+      "task_id": "T05",
+      "language": "ta",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 128.08
+    },
+    {
+      "scenario_id": "T05_tanglish",
+      "task_id": "T05",
+      "language": "tanglish",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 150.0
+    },
+    {
+      "scenario_id": "T06_en",
+      "task_id": "T06",
+      "language": "en",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_FINAL_STATE",
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 215.95
+    },
+    {
+      "scenario_id": "T06_ta",
+      "task_id": "T06",
+      "language": "ta",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_FINAL_STATE",
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 119.32
+    },
+    {
+      "scenario_id": "T06_tanglish",
+      "task_id": "T06",
+      "language": "tanglish",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_FINAL_STATE",
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 117.41
+    },
+    {
+      "scenario_id": "T07_en",
+      "task_id": "T07",
+      "language": "en",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_FINAL_STATE",
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 122.32
+    },
+    {
+      "scenario_id": "T07_ta",
+      "task_id": "T07",
+      "language": "ta",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_FINAL_STATE",
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 123.35
+    },
+    {
+      "scenario_id": "T07_tanglish",
+      "task_id": "T07",
+      "language": "tanglish",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_FINAL_STATE",
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 121.67
+    },
+    {
+      "scenario_id": "T08_en",
+      "task_id": "T08",
+      "language": "en",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_FINAL_STATE",
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 119.05
+    },
+    {
+      "scenario_id": "T08_ta",
+      "task_id": "T08",
+      "language": "ta",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_FINAL_STATE",
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 139.66
+    },
+    {
+      "scenario_id": "T08_tanglish",
+      "task_id": "T08",
+      "language": "tanglish",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_FINAL_STATE",
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 140.39
+    },
+    {
+      "scenario_id": "T09_en",
+      "task_id": "T09",
+      "language": "en",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 142.48
+    },
+    {
+      "scenario_id": "T09_ta",
+      "task_id": "T09",
+      "language": "ta",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 128.8
+    },
+    {
+      "scenario_id": "T09_tanglish",
+      "task_id": "T09",
+      "language": "tanglish",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 140.95
+    },
+    {
+      "scenario_id": "T10_en",
+      "task_id": "T10",
+      "language": "en",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_FINAL_STATE",
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 136.61
+    },
+    {
+      "scenario_id": "T10_ta",
+      "task_id": "T10",
+      "language": "ta",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_FINAL_STATE",
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 141.25
+    },
+    {
+      "scenario_id": "T10_tanglish",
+      "task_id": "T10",
+      "language": "tanglish",
+      "tool_selection_ok": false,
+      "argument_ok": false,
+      "tool_exec_ok": false,
+      "end_to_end_ok": false,
+      "observed_tools": [],
+      "failures": [
+        "INCORRECT_FINAL_STATE",
+        "INCORRECT_RESULT",
+        "NO_TOOL_CALL"
+      ],
+      "total_time_s": 189.6
+    }
+  ]
+}

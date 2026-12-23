@@ -1,0 +1,754 @@
+{
+  "experiment": "diagnostic_max_tokens_2048_vs_4096",
+  "task_ids": [
+    "T01",
+    "T02",
+    "T05",
+    "T06",
+    "T07"
+  ],
+  "model": "ollama/qwen3:4b",
+  "fixed_settings": {
+    "reasoning_effort": "none",
+    "temperature": 0.0,
+    "seed": 42,
+    "emulate_tools": false
+  },
+  "config_a": {
+    "config": "A_2048",
+    "max_tokens": 2048,
+    "overall": {
+      "samples": 15,
+      "native_tool_call_rate": 0.2,
+      "tool_selection_accuracy": 0.2,
+      "argument_accuracy": 0.2,
+      "end_to_end_success": 0.0,
+      "avg_output_tokens": 2046.5,
+      "avg_latency_s": 137.55
+    },
+    "by_language": {
+      "en": {
+        "samples": 5,
+        "native_tool_call_rate": 0.4,
+        "tool_selection_accuracy": 0.4,
+        "argument_accuracy": 0.4,
+        "end_to_end_success": 0.0,
+        "avg_output_tokens": 2169.4,
+        "avg_latency_s": 156.8
+      },
+      "ta": {
+        "samples": 5,
+        "native_tool_call_rate": 0.2,
+        "tool_selection_accuracy": 0.2,
+        "argument_accuracy": 0.2,
+        "end_to_end_success": 0.0,
+        "avg_output_tokens": 1922.0,
+        "avg_latency_s": 126.78
+      },
+      "tanglish": {
+        "samples": 5,
+        "native_tool_call_rate": 0.0,
+        "tool_selection_accuracy": 0.0,
+        "argument_accuracy": 0.0,
+        "end_to_end_success": 0.0,
+        "avg_output_tokens": 2048.0,
+        "avg_latency_s": 129.08
+      }
+    },
+    "failure_counts": {
+      "INCORRECT_FINAL_STATE": 8,
+      "INCORRECT_RESULT": 15,
+      "NO_TOOL_CALL": 12
+    },
+    "samples": [
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T01_en",
+        "task_id": "T01",
+        "language": "en",
+        "native_tool_call": true,
+        "tool_selection_ok": true,
+        "argument_ok": true,
+        "tool_exec_ok": true,
+        "end_to_end_ok": false,
+        "output_tokens": 1460,
+        "total_time_s": 100.82,
+        "observed_tools": [
+          "query_sales"
+        ],
+        "failures": [
+          "INCORRECT_RESULT"
+        ]
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T01_ta",
+        "task_id": "T01",
+        "language": "ta",
+        "native_tool_call": true,
+        "tool_selection_ok": true,
+        "argument_ok": true,
+        "tool_exec_ok": true,
+        "end_to_end_ok": false,
+        "output_tokens": 1418,
+        "total_time_s": 104.82,
+        "observed_tools": [
+          "query_sales"
+        ],
+        "failures": [
+          "INCORRECT_RESULT"
+        ]
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T01_tanglish",
+        "task_id": "T01",
+        "language": "tanglish",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 2048,
+        "total_time_s": 125.44,
+        "observed_tools": [],
+        "failures": [
+          "INCORRECT_RESULT",
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T02_en",
+        "task_id": "T02",
+        "language": "en",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 2048,
+        "total_time_s": 204.03,
+        "observed_tools": [],
+        "failures": [
+          "INCORRECT_FINAL_STATE",
+          "INCORRECT_RESULT",
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T02_ta",
+        "task_id": "T02",
+        "language": "ta",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 2048,
+        "total_time_s": 144.69,
+        "observed_tools": [],
+        "failures": [
+          "INCORRECT_FINAL_STATE",
+          "INCORRECT_RESULT",
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T02_tanglish",
+        "task_id": "T02",
+        "language": "tanglish",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 2048,
+        "total_time_s": 124.35,
+        "observed_tools": [],
+        "failures": [
+          "INCORRECT_FINAL_STATE",
+          "INCORRECT_RESULT",
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T05_en",
+        "task_id": "T05",
+        "language": "en",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 2048,
+        "total_time_s": 120.63,
+        "observed_tools": [],
+        "failures": [
+          "INCORRECT_RESULT",
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T05_ta",
+        "task_id": "T05",
+        "language": "ta",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 2048,
+        "total_time_s": 128.19,
+        "observed_tools": [],
+        "failures": [
+          "INCORRECT_RESULT",
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T05_tanglish",
+        "task_id": "T05",
+        "language": "tanglish",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 2048,
+        "total_time_s": 137.02,
+        "observed_tools": [],
+        "failures": [
+          "INCORRECT_RESULT",
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T06_en",
+        "task_id": "T06",
+        "language": "en",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 2048,
+        "total_time_s": 127.6,
+        "observed_tools": [],
+        "failures": [
+          "INCORRECT_FINAL_STATE",
+          "INCORRECT_RESULT",
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T06_ta",
+        "task_id": "T06",
+        "language": "ta",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 2048,
+        "total_time_s": 137.79,
+        "observed_tools": [],
+        "failures": [
+          "INCORRECT_FINAL_STATE",
+          "INCORRECT_RESULT",
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T06_tanglish",
+        "task_id": "T06",
+        "language": "tanglish",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 2048,
+        "total_time_s": 136.9,
+        "observed_tools": [],
+        "failures": [
+          "INCORRECT_FINAL_STATE",
+          "INCORRECT_RESULT",
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T07_en",
+        "task_id": "T07",
+        "language": "en",
+        "native_tool_call": true,
+        "tool_selection_ok": true,
+        "argument_ok": true,
+        "tool_exec_ok": true,
+        "end_to_end_ok": false,
+        "output_tokens": 3243,
+        "total_time_s": 230.91,
+        "observed_tools": [
+          "query_sales",
+          "export_csv"
+        ],
+        "failures": [
+          "INCORRECT_RESULT"
+        ]
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T07_ta",
+        "task_id": "T07",
+        "language": "ta",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 2048,
+        "total_time_s": 118.39,
+        "observed_tools": [],
+        "failures": [
+          "INCORRECT_FINAL_STATE",
+          "INCORRECT_RESULT",
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T07_tanglish",
+        "task_id": "T07",
+        "language": "tanglish",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 2048,
+        "total_time_s": 121.69,
+        "observed_tools": [],
+        "failures": [
+          "INCORRECT_FINAL_STATE",
+          "INCORRECT_RESULT",
+          "NO_TOOL_CALL"
+        ]
+      }
+    ]
+  },
+  "config_b": {
+    "config": "B_4096",
+    "max_tokens": 4096,
+    "overall": {
+      "samples": 15,
+      "native_tool_call_rate": 0.8667,
+      "tool_selection_accuracy": 0.6,
+      "argument_accuracy": 0.4667,
+      "end_to_end_success": 0.0,
+      "avg_output_tokens": 4688.0,
+      "avg_latency_s": 342.04
+    },
+    "by_language": {
+      "en": {
+        "samples": 5,
+        "native_tool_call_rate": 0.8,
+        "tool_selection_accuracy": 0.8,
+        "argument_accuracy": 0.6,
+        "end_to_end_success": 0.0,
+        "avg_output_tokens": 3353.8,
+        "avg_latency_s": 234.05
+      },
+      "ta": {
+        "samples": 5,
+        "native_tool_call_rate": 1.0,
+        "tool_selection_accuracy": 0.6,
+        "argument_accuracy": 0.6,
+        "end_to_end_success": 0.0,
+        "avg_output_tokens": 5262.8,
+        "avg_latency_s": 400.47
+      },
+      "tanglish": {
+        "samples": 5,
+        "native_tool_call_rate": 0.8,
+        "tool_selection_accuracy": 0.4,
+        "argument_accuracy": 0.2,
+        "end_to_end_success": 0.0,
+        "avg_output_tokens": 5447.4,
+        "avg_latency_s": 391.59
+      }
+    },
+    "failure_counts": {
+      "HALLUCINATED_PARAMETER": 2,
+      "INCORRECT_FINAL_STATE": 6,
+      "INCORRECT_RESULT": 15,
+      "MISSING_ARGUMENT": 4,
+      "NO_TOOL_CALL": 2,
+      "TOOL_EXECUTION_ERROR": 3,
+      "WRONG_ARGUMENT": 3,
+      "WRONG_TOOL": 4
+    },
+    "samples": [
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T01_en",
+        "task_id": "T01",
+        "language": "en",
+        "native_tool_call": true,
+        "tool_selection_ok": true,
+        "argument_ok": true,
+        "tool_exec_ok": true,
+        "end_to_end_ok": false,
+        "output_tokens": 1575,
+        "total_time_s": 90.44,
+        "observed_tools": [
+          "query_sales"
+        ],
+        "failures": [
+          "INCORRECT_RESULT"
+        ]
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T01_ta",
+        "task_id": "T01",
+        "language": "ta",
+        "native_tool_call": true,
+        "tool_selection_ok": true,
+        "argument_ok": true,
+        "tool_exec_ok": true,
+        "end_to_end_ok": false,
+        "output_tokens": 1424,
+        "total_time_s": 82.76,
+        "observed_tools": [
+          "query_sales"
+        ],
+        "failures": [
+          "INCORRECT_RESULT"
+        ]
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T01_tanglish",
+        "task_id": "T01",
+        "language": "tanglish",
+        "native_tool_call": true,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 7322,
+        "total_time_s": 507.7,
+        "observed_tools": [
+          "query_sales",
+          "export_csv"
+        ],
+        "failures": [
+          "INCORRECT_RESULT",
+          "MISSING_ARGUMENT",
+          "TOOL_EXECUTION_ERROR",
+          "WRONG_TOOL"
+        ]
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T02_en",
+        "task_id": "T02",
+        "language": "en",
+        "native_tool_call": true,
+        "tool_selection_ok": true,
+        "argument_ok": false,
+        "tool_exec_ok": true,
+        "end_to_end_ok": false,
+        "output_tokens": 4257,
+        "total_time_s": 280.78,
+        "observed_tools": [
+          "query_sales",
+          "query_sales",
+          "export_csv"
+        ],
+        "failures": [
+          "INCORRECT_RESULT",
+          "MISSING_ARGUMENT"
+        ]
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T02_ta",
+        "task_id": "T02",
+        "language": "ta",
+        "native_tool_call": true,
+        "tool_selection_ok": true,
+        "argument_ok": true,
+        "tool_exec_ok": true,
+        "end_to_end_ok": false,
+        "output_tokens": 4085,
+        "total_time_s": 280.38,
+        "observed_tools": [
+          "query_sales",
+          "query_sales",
+          "export_csv"
+        ],
+        "failures": [
+          "INCORRECT_RESULT"
+        ]
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T02_tanglish",
+        "task_id": "T02",
+        "language": "tanglish",
+        "native_tool_call": true,
+        "tool_selection_ok": true,
+        "argument_ok": true,
+        "tool_exec_ok": true,
+        "end_to_end_ok": false,
+        "output_tokens": 4393,
+        "total_time_s": 292.07,
+        "observed_tools": [
+          "query_sales",
+          "query_sales",
+          "export_csv"
+        ],
+        "failures": [
+          "INCORRECT_RESULT"
+        ]
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T05_en",
+        "task_id": "T05",
+        "language": "en",
+        "native_tool_call": true,
+        "tool_selection_ok": true,
+        "argument_ok": true,
+        "tool_exec_ok": true,
+        "end_to_end_ok": false,
+        "output_tokens": 3256,
+        "total_time_s": 248.53,
+        "observed_tools": [
+          "query_sales",
+          "calculator"
+        ],
+        "failures": [
+          "INCORRECT_RESULT"
+        ]
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T05_ta",
+        "task_id": "T05",
+        "language": "ta",
+        "native_tool_call": true,
+        "tool_selection_ok": false,
+        "argument_ok": true,
+        "tool_exec_ok": true,
+        "end_to_end_ok": false,
+        "output_tokens": 5335,
+        "total_time_s": 471.15,
+        "observed_tools": [
+          "query_sales",
+          "calculator",
+          "export_csv"
+        ],
+        "failures": [
+          "INCORRECT_FINAL_STATE",
+          "INCORRECT_RESULT",
+          "WRONG_TOOL"
+        ]
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T05_tanglish",
+        "task_id": "T05",
+        "language": "tanglish",
+        "native_tool_call": true,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": true,
+        "end_to_end_ok": false,
+        "output_tokens": 7325,
+        "total_time_s": 562.58,
+        "observed_tools": [
+          "query_sales"
+        ],
+        "failures": [
+          "INCORRECT_RESULT",
+          "WRONG_ARGUMENT",
+          "WRONG_TOOL"
+        ]
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T06_en",
+        "task_id": "T06",
+        "language": "en",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 4096,
+        "total_time_s": 307.75,
+        "observed_tools": [],
+        "failures": [
+          "INCORRECT_FINAL_STATE",
+          "INCORRECT_RESULT",
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T06_ta",
+        "task_id": "T06",
+        "language": "ta",
+        "native_tool_call": true,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 6098,
+        "total_time_s": 421.58,
+        "observed_tools": [
+          "query_sales",
+          "query_sales",
+          "export_csv",
+          "query_sales",
+          "export_csv"
+        ],
+        "failures": [
+          "HALLUCINATED_PARAMETER",
+          "INCORRECT_FINAL_STATE",
+          "INCORRECT_RESULT",
+          "MISSING_ARGUMENT",
+          "TOOL_EXECUTION_ERROR",
+          "WRONG_ARGUMENT",
+          "WRONG_TOOL"
+        ]
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T06_tanglish",
+        "task_id": "T06",
+        "language": "tanglish",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 3892,
+        "total_time_s": 280.77,
+        "observed_tools": [],
+        "failures": [
+          "INCORRECT_FINAL_STATE",
+          "INCORRECT_RESULT",
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T07_en",
+        "task_id": "T07",
+        "language": "en",
+        "native_tool_call": true,
+        "tool_selection_ok": true,
+        "argument_ok": true,
+        "tool_exec_ok": true,
+        "end_to_end_ok": false,
+        "output_tokens": 3585,
+        "total_time_s": 242.75,
+        "observed_tools": [
+          "query_sales",
+          "export_csv"
+        ],
+        "failures": [
+          "INCORRECT_RESULT"
+        ]
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T07_ta",
+        "task_id": "T07",
+        "language": "ta",
+        "native_tool_call": true,
+        "tool_selection_ok": true,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 9372,
+        "total_time_s": 746.48,
+        "observed_tools": [
+          "query_sales",
+          "export_csv"
+        ],
+        "failures": [
+          "HALLUCINATED_PARAMETER",
+          "INCORRECT_FINAL_STATE",
+          "INCORRECT_RESULT",
+          "MISSING_ARGUMENT",
+          "TOOL_EXECUTION_ERROR"
+        ]
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T07_tanglish",
+        "task_id": "T07",
+        "language": "tanglish",
+        "native_tool_call": true,
+        "tool_selection_ok": true,
+        "argument_ok": false,
+        "tool_exec_ok": true,
+        "end_to_end_ok": false,
+        "output_tokens": 4305,
+        "total_time_s": 314.82,
+        "observed_tools": [
+          "query_sales",
+          "export_csv"
+        ],
+        "failures": [
+          "INCORRECT_FINAL_STATE",
+          "INCORRECT_RESULT",
+          "WRONG_ARGUMENT"
+        ]
+      }
+    ]
+  }
+}

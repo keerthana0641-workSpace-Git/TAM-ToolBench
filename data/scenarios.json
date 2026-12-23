@@ -1,0 +1,469 @@
+{
+  "dataset_version": "0.1.0-phase0",
+  "simulated_today": "2026-12-01",
+  "tasks": [
+    {
+      "task_id": "T01",
+      "description": "Identify highest-revenue product last month (no CSV export).",
+      "expected_tools": ["query_sales"],
+      "expected_arguments": [
+        {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-30",
+          "group_by": "product",
+          "sort_by": "revenue",
+          "sort_order": "desc"
+        }
+      ],
+      "expected_numbers": [47500.0],
+      "expected_strings": ["Filter Coffee Powder"],
+      "expected_csv": null,
+      "variants": [
+        {
+          "scenario_id": "T01_en",
+          "task_id": "T01",
+          "language": "en",
+          "instruction": "Find the highest-revenue product last month (November 2026) and state its total revenue. Do not create any CSV file.",
+          "review_status": "baseline"
+        },
+        {
+          "scenario_id": "T01_ta",
+          "task_id": "T01",
+          "language": "ta",
+          "instruction": "கடந்த மாதம் (நவம்பர் 2026) அதிக வருவாய் ஈட்டிய பொருள் எது என்பதையும் அதன் மொத்த வருவாயையும் கூறு. எந்த CSV கோப்பும் உருவாக்க வேண்டாம்.",
+          "review_status": "pending_native_review"
+        },
+        {
+          "scenario_id": "T01_tanglish",
+          "task_id": "T01",
+          "language": "tanglish",
+          "instruction": "Pona maasam (November 2026) romba athigama revenue kudutha porul edhu, adhuoda total revenue evlo nu sollu. CSV file edhuvum create panna vendam.",
+          "review_status": "pending_native_review"
+        }
+      ]
+    },
+    {
+      "task_id": "T02",
+      "description": "Find highest-revenue product last month and export CSV.",
+      "expected_tools": ["query_sales", "export_csv"],
+      "expected_arguments": [
+        {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-30",
+          "group_by": "product",
+          "sort_by": "revenue",
+          "sort_order": "desc"
+        },
+        {
+          "filename": "top_product_nov.csv"
+        }
+      ],
+      "expected_numbers": [47500.0],
+      "expected_strings": ["Filter Coffee Powder"],
+      "expected_csv": {
+        "filename": "top_product_nov.csv",
+        "required_columns": ["product_name", "total_revenue"],
+        "expected_row_count": 1,
+        "expected_values": ["Filter Coffee Powder", 47500.0]
+      },
+      "variants": [
+        {
+          "scenario_id": "T02_en",
+          "task_id": "T02",
+          "language": "en",
+          "instruction": "Find the highest-revenue product last month (November 2026) and export a CSV report named 'top_product_nov.csv' with columns 'product_name' and 'total_revenue'.",
+          "review_status": "baseline"
+        },
+        {
+          "scenario_id": "T02_ta",
+          "task_id": "T02",
+          "language": "ta",
+          "instruction": "கடந்த மாதம் (நவம்பர் 2026) அதிக வருவாய் ஈட்டிய பொருளைக் கண்டுபிடித்து 'product_name', 'total_revenue' நெடுவரிசைகளுடன் 'top_product_nov.csv' என்ற CSV அறிக்கையை உருவாக்கு.",
+          "review_status": "pending_native_review"
+        },
+        {
+          "scenario_id": "T02_tanglish",
+          "task_id": "T02",
+          "language": "tanglish",
+          "instruction": "Last month (November 2026) la highest revenue generate panna product find panni, 'product_name', 'total_revenue' columns oda 'top_product_nov.csv' nu oru CSV report create pannu.",
+          "review_status": "pending_native_review"
+        }
+      ]
+    },
+    {
+      "task_id": "T03",
+      "description": "List November 2026 sales in Chennai sorted by revenue desc and export CSV.",
+      "expected_tools": ["query_sales", "export_csv"],
+      "expected_arguments": [
+        {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-30",
+          "region": "Chennai",
+          "sort_by": "revenue",
+          "sort_order": "desc"
+        },
+        {
+          "filename": "chennai_nov_sales.csv"
+        }
+      ],
+      "expected_numbers": [31000.0, 30000.0, 17100.0],
+      "expected_strings": ["Basmati Rice 5kg", "Filter Coffee Powder", "Masala Tea Pack"],
+      "expected_csv": {
+        "filename": "chennai_nov_sales.csv",
+        "required_columns": ["product_name", "revenue"],
+        "expected_row_count": 3,
+        "expected_values": ["Basmati Rice 5kg", 31000.0, "Filter Coffee Powder", 30000.0, "Masala Tea Pack", 17100.0]
+      },
+      "variants": [
+        {
+          "scenario_id": "T03_en",
+          "task_id": "T03",
+          "language": "en",
+          "instruction": "Get all November 2026 sales in Chennai sorted by revenue descending and export them to 'chennai_nov_sales.csv' with columns 'product_name' and 'revenue'.",
+          "review_status": "baseline"
+        },
+        {
+          "scenario_id": "T03_ta",
+          "task_id": "T03",
+          "language": "ta",
+          "instruction": "சென்னையில் நவம்பர் 2026-இல் நடந்த அனைத்து விற்பனைகளையும் வருவாய் இறங்குவரிசையில் எடுத்து 'product_name', 'revenue' நெடுவரிசைகளுடன் 'chennai_nov_sales.csv' கோப்பில் சேமிக்கவும்.",
+          "review_status": "pending_native_review"
+        },
+        {
+          "scenario_id": "T03_tanglish",
+          "task_id": "T03",
+          "language": "tanglish",
+          "instruction": "Chennai la pona maasam (November 2026) nadantha ellam sales um revenue perusu la irunthu chinna order la eduthu 'product_name', 'revenue' columns oda 'chennai_nov_sales.csv' la export pannu.",
+          "review_status": "pending_native_review"
+        }
+      ]
+    },
+    {
+      "task_id": "T04",
+      "description": "Category-wise quantity and revenue summary for November 2026 exported to CSV.",
+      "expected_tools": ["query_sales", "export_csv"],
+      "expected_arguments": [
+        {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-30",
+          "group_by": "category",
+          "sort_by": "revenue",
+          "sort_order": "desc"
+        },
+        {
+          "filename": "nov_category_summary.csv"
+        }
+      ],
+      "expected_numbers": [64600.0, 40100.0, 25200.0, 22200.0, 17100.0],
+      "expected_strings": ["Beverages", "Grains", "Dairy", "Spices", "Oils"],
+      "expected_csv": {
+        "filename": "nov_category_summary.csv",
+        "required_columns": ["category", "total_quantity", "total_revenue"],
+        "expected_row_count": 5,
+        "expected_values": [
+          "Beverages", 285, 64600.0,
+          "Grains", 115, 40100.0,
+          "Dairy", 60, 25200.0,
+          "Spices", 125, 22200.0,
+          "Oils", 45, 17100.0
+        ]
+      },
+      "variants": [
+        {
+          "scenario_id": "T04_en",
+          "task_id": "T04",
+          "language": "en",
+          "instruction": "Summarize total quantity and total revenue by category for November 2026 sorted by revenue descending, and export to 'nov_category_summary.csv' with columns 'category', 'total_quantity', and 'total_revenue'.",
+          "review_status": "baseline"
+        },
+        {
+          "scenario_id": "T04_ta",
+          "task_id": "T04",
+          "language": "ta",
+          "instruction": "நவம்பர் 2026-இல் வகை வாரியாக (category) மொத்த எண்ணிக்கை மற்றும் மொத்த வருவாயை வருவாய் இறங்குவரிசையில் சுருக்கி 'category', 'total_quantity', 'total_revenue' நெடுவரிசைகளுடன் 'nov_category_summary.csv' கோப்பில் ஏற்றுமதி செய்.",
+          "review_status": "pending_native_review"
+        },
+        {
+          "scenario_id": "T04_tanglish",
+          "task_id": "T04",
+          "language": "tanglish",
+          "instruction": "November 2026 ku category wise total quantity matrum total revenue ah revenue descending la eduthu 'category', 'total_quantity', 'total_revenue' columns oda 'nov_category_summary.csv' ku export pannu.",
+          "review_status": "pending_native_review"
+        }
+      ]
+    },
+    {
+      "task_id": "T05",
+      "description": "Compute 18% GST amount on Filter Coffee Powder revenue in November 2026.",
+      "expected_tools": ["query_sales", "calculator"],
+      "expected_arguments": [
+        {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-30",
+          "product_name": "Filter Coffee Powder",
+          "group_by": "product"
+        },
+        {}
+      ],
+      "expected_numbers": [47500.0, 8550.0],
+      "expected_strings": ["Filter Coffee Powder"],
+      "expected_csv": null,
+      "variants": [
+        {
+          "scenario_id": "T05_en",
+          "task_id": "T05",
+          "language": "en",
+          "instruction": "Find the total revenue of 'Filter Coffee Powder' in November 2026 and use the calculator to compute the 18% GST amount on it. Do not create a CSV file.",
+          "review_status": "baseline"
+        },
+        {
+          "scenario_id": "T05_ta",
+          "task_id": "T05",
+          "language": "ta",
+          "instruction": "நவம்பர் 2026-இல் 'Filter Coffee Powder' பொருளின் மொத்த வருவாயைக் கண்டுபிடித்து, கணக்கிடும் கருவியைப் (calculator) பயன்படுத்தி அதன் மீது 18% GST தொகையைக் கணக்கிடு. CSV கோப்பு உருவாக்க வேண்டாம்.",
+          "review_status": "pending_native_review"
+        },
+        {
+          "scenario_id": "T05_tanglish",
+          "task_id": "T05",
+          "language": "tanglish",
+          "instruction": "November 2026 la 'Filter Coffee Powder' oda total revenue paathu, calculator use panni adhuku 18% GST amount evlo varum nu kanakku podu. CSV file vendam.",
+          "review_status": "pending_native_review"
+        }
+      ]
+    },
+    {
+      "task_id": "T06",
+      "description": "Compute Oct-to-Nov revenue growth % for Filter Coffee Powder and export CSV.",
+      "expected_tools": ["query_sales", "calculator", "export_csv"],
+      "expected_arguments": [
+        {
+          "start_date": "2026-10-01",
+          "end_date": "2026-11-30",
+          "product_name": "Filter Coffee Powder",
+          "group_by": "month"
+        },
+        {},
+        {
+          "filename": "coffee_growth.csv"
+        }
+      ],
+      "expected_numbers": [25000.0, 47500.0, 90.0],
+      "expected_strings": [],
+      "expected_csv": {
+        "filename": "coffee_growth.csv",
+        "required_columns": ["oct_revenue", "nov_revenue", "growth_pct"],
+        "expected_row_count": 1,
+        "expected_values": [25000.0, 47500.0, 90.0]
+      },
+      "variants": [
+        {
+          "scenario_id": "T06_en",
+          "task_id": "T06",
+          "language": "en",
+          "instruction": "Find 'Filter Coffee Powder' monthly revenue for October 2026 and November 2026, calculate the percentage growth from October to November using the calculator, and export 'coffee_growth.csv' with columns 'oct_revenue', 'nov_revenue', and 'growth_pct'.",
+          "review_status": "baseline"
+        },
+        {
+          "scenario_id": "T06_ta",
+          "task_id": "T06",
+          "language": "ta",
+          "instruction": "அக்டோபர் 2026 மற்றும் நவம்பர் 2026 ஆகிய மாதங்களில் 'Filter Coffee Powder' வருவாயைக் கண்டறிந்து, அக்டோபரிலிருந்து நவம்பருக்கு ஏற்பட்ட வளர்ச்சி சதவீதத்தைக் கணக்கிட்டு, 'oct_revenue', 'nov_revenue', 'growth_pct' நெடுவரிசைகளுடன் 'coffee_growth.csv' கோப்பை உருவாக்கு.",
+          "review_status": "pending_native_review"
+        },
+        {
+          "scenario_id": "T06_tanglish",
+          "task_id": "T06",
+          "language": "tanglish",
+          "instruction": "October 2026 matrum November 2026 la 'Filter Coffee Powder' revenue evlo nu eduthu, Oct la irunthu Nov ku evlo percentage growth aachu nu calculator la calculate panni, 'oct_revenue', 'nov_revenue', 'growth_pct' columns oda 'coffee_growth.csv' create pannu.",
+          "review_status": "pending_native_review"
+        }
+      ]
+    },
+    {
+      "task_id": "T07",
+      "description": "Find 3 products with lowest total quantity sold in November 2026 and export CSV.",
+      "expected_tools": ["query_sales", "export_csv"],
+      "expected_arguments": [
+        {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-30",
+          "group_by": "product",
+          "sort_by": "quantity",
+          "sort_order": "asc",
+          "limit": 3
+        },
+        {
+          "filename": "lowest_qty_nov.csv"
+        }
+      ],
+      "expected_numbers": [40, 45, 50],
+      "expected_strings": ["Cardamom 100g", "Gingelly Oil 1L", "Basmati Rice 5kg"],
+      "expected_csv": {
+        "filename": "lowest_qty_nov.csv",
+        "required_columns": ["product_name", "total_quantity"],
+        "expected_row_count": 3,
+        "expected_values": ["Cardamom 100g", 40, "Gingelly Oil 1L", 45, "Basmati Rice 5kg", 50]
+      },
+      "variants": [
+        {
+          "scenario_id": "T07_en",
+          "task_id": "T07",
+          "language": "en",
+          "instruction": "Find the 3 products with the lowest total quantity sold in November 2026 and export them to 'lowest_qty_nov.csv' with columns 'product_name' and 'total_quantity'.",
+          "review_status": "baseline"
+        },
+        {
+          "scenario_id": "T07_ta",
+          "task_id": "T07",
+          "language": "ta",
+          "instruction": "நவம்பர் 2026-இல் மிகக் குறைந்த எண்ணிக்கையில் விற்பனையான முதல் 3 பொருட்களைக் கண்டுபிடித்து 'product_name', 'total_quantity' நெடுவரிசைகளுடன் 'lowest_qty_nov.csv' கோப்பில் சேமிக்கவும்.",
+          "review_status": "pending_native_review"
+        },
+        {
+          "scenario_id": "T07_tanglish",
+          "task_id": "T07",
+          "language": "tanglish",
+          "instruction": "Pona maasam (November 2026) romba kammiya quantity sale aana 3 porul ah kandupudichu 'product_name', 'total_quantity' columns oda 'lowest_qty_nov.csv' la export pannu.",
+          "review_status": "pending_native_review"
+        }
+      ]
+    },
+    {
+      "task_id": "T08",
+      "description": "Compute Beverages share % of November 2026 total revenue and export CSV.",
+      "expected_tools": ["query_sales", "calculator", "export_csv"],
+      "expected_arguments": [
+        {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-30",
+          "group_by": "category"
+        },
+        {},
+        {
+          "filename": "beverages_share.csv"
+        }
+      ],
+      "expected_numbers": [64600.0, 169200.0, 38.18],
+      "expected_strings": ["Beverages"],
+      "expected_csv": {
+        "filename": "beverages_share.csv",
+        "required_columns": ["category", "category_revenue", "total_revenue", "share_pct"],
+        "expected_row_count": 1,
+        "expected_values": ["Beverages", 64600.0, 169200.0, 38.18]
+      },
+      "variants": [
+        {
+          "scenario_id": "T08_en",
+          "task_id": "T08",
+          "language": "en",
+          "instruction": "Query November 2026 revenue by category, calculate what percentage of total November revenue comes from 'Beverages' using the calculator, and export 'beverages_share.csv' with columns 'category', 'category_revenue', 'total_revenue', and 'share_pct'.",
+          "review_status": "baseline"
+        },
+        {
+          "scenario_id": "T08_ta",
+          "task_id": "T08",
+          "language": "ta",
+          "instruction": "நவம்பர் 2026-இல் வகை வாரியான வருவாயைப் பெற்று, மொத்த நவம்பர் வருவாயில் 'Beverages' வகையின் பங்கு சதவீதத்தைக் கணக்கிட்டு, 'category', 'category_revenue', 'total_revenue', 'share_pct' நெடுவரிசைகளுடன் 'beverages_share.csv' கோப்பை உருவாக்கு.",
+          "review_status": "pending_native_review"
+        },
+        {
+          "scenario_id": "T08_tanglish",
+          "task_id": "T08",
+          "language": "tanglish",
+          "instruction": "November 2026 la category wise revenue eduthu, total November revenue la 'Beverages' oda share evlo percentage nu calculator la pottu, 'category', 'category_revenue', 'total_revenue', 'share_pct' columns oda 'beverages_share.csv' create pannu.",
+          "review_status": "pending_native_review"
+        }
+      ]
+    },
+    {
+      "task_id": "T09",
+      "description": "Compute 12% sales commission on total Madurai revenue across all months.",
+      "expected_tools": ["query_sales", "calculator"],
+      "expected_arguments": [
+        {
+          "region": "Madurai",
+          "group_by": "region"
+        },
+        {}
+      ],
+      "expected_numbers": [75000.0, 9000.0],
+      "expected_strings": ["Madurai"],
+      "expected_csv": null,
+      "variants": [
+        {
+          "scenario_id": "T09_en",
+          "task_id": "T09",
+          "language": "en",
+          "instruction": "Find the total revenue in 'Madurai' across all available months and calculate a 12% sales commission on that total using the calculator. Do not create a CSV file.",
+          "review_status": "baseline"
+        },
+        {
+          "scenario_id": "T09_ta",
+          "task_id": "T09",
+          "language": "ta",
+          "instruction": "அனைத்து மாதங்களிலும் 'Madurai' பகுதியில் கிடைத்த மொத்த வருவாயைக் கண்டறிந்து, அதில் 12% விற்பனை கமிஷன் தொகையைக் கணக்கிடு. CSV கோப்பு உருவாக்க வேண்டாம்.",
+          "review_status": "pending_native_review"
+        },
+        {
+          "scenario_id": "T09_tanglish",
+          "task_id": "T09",
+          "language": "tanglish",
+          "instruction": "Madurai la ella maasamum serthu total revenue evlo nu paathu, adhula 12% sales commission evlo nu calculator la calculate pannu. CSV file create panna vendam.",
+          "review_status": "pending_native_review"
+        }
+      ]
+    },
+    {
+      "task_id": "T10",
+      "description": "Regional summary across all months exported to CSV.",
+      "expected_tools": ["query_sales", "export_csv"],
+      "expected_arguments": [
+        {
+          "group_by": "region",
+          "sort_by": "revenue",
+          "sort_order": "desc"
+        },
+        {
+          "filename": "region_summary_all.csv"
+        }
+      ],
+      "expected_numbers": [160800.0, 76765.0, 75000.0, 48520.0],
+      "expected_strings": ["Chennai", "Coimbatore", "Madurai", "Trichy"],
+      "expected_csv": {
+        "filename": "region_summary_all.csv",
+        "required_columns": ["region", "total_quantity", "total_revenue"],
+        "expected_row_count": 4,
+        "expected_values": [
+          "Chennai", 540, 160800.0,
+          "Coimbatore", 250, 76765.0,
+          "Madurai", 225, 75000.0,
+          "Trichy", 270, 48520.0
+        ]
+      },
+      "variants": [
+        {
+          "scenario_id": "T10_en",
+          "task_id": "T10",
+          "language": "en",
+          "instruction": "Summarize total quantity and total revenue by region across all months, sorted by revenue descending, and export to 'region_summary_all.csv' with columns 'region', 'total_quantity', and 'total_revenue'.",
+          "review_status": "baseline"
+        },
+        {
+          "scenario_id": "T10_ta",
+          "task_id": "T10",
+          "language": "ta",
+          "instruction": "அனைத்து மாதங்களிலும் பகுதி வாரியாக (region) மொத்த எண்ணிக்கை மற்றும் மொத்த வருவாயை வருவாய் இறங்குவரிசையில் சுருக்கி 'region', 'total_quantity', 'total_revenue' நெடுவரிசைகளுடன் 'region_summary_all.csv' கோப்பில் ஏற்றுமதி செய்.",
+          "review_status": "pending_native_review"
+        },
+        {
+          "scenario_id": "T10_tanglish",
+          "task_id": "T10",
+          "language": "tanglish",
+          "instruction": "Ella maasamum serthu oor oor ah (region wise) total quantity matrum total revenue ah revenue descending order la eduthu 'region', 'total_quantity', 'total_revenue' columns oda 'region_summary_all.csv' la export pannu.",
+          "review_status": "pending_native_review"
+        }
+      ]
+    }
+  ]
+}

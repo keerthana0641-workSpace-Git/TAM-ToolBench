@@ -1,0 +1,997 @@
+{
+  "experiment": "diagnostic_v2_max_tokens_2048_vs_4096",
+  "db_rows_verified": 20,
+  "task_ids": [
+    "T01",
+    "T02",
+    "T05",
+    "T06",
+    "T07"
+  ],
+  "model": "ollama/qwen3:4b",
+  "fixed_settings": {
+    "reasoning_effort": "none",
+    "temperature": 0.0,
+    "seed": 42,
+    "emulate_tools": false
+  },
+  "config_a": {
+    "config": "A_2048",
+    "max_tokens": 2048,
+    "overall": {
+      "samples": 15,
+      "native_tool_call_rate": 0.2,
+      "tool_selection_accuracy": 0.2,
+      "argument_accuracy": 0.2,
+      "tool_execution_success": 0.2,
+      "tool_result_correctness": 0.2,
+      "final_response_correctness": 0.2,
+      "csv_correctness": 0.1111,
+      "csv_samples": 9,
+      "end_to_end_success": 0.2,
+      "avg_output_tokens": 2044.8,
+      "avg_latency_s": 138.51
+    },
+    "by_language": {
+      "en": {
+        "samples": 5,
+        "native_tool_call_rate": 0.4,
+        "tool_selection_accuracy": 0.4,
+        "argument_accuracy": 0.4,
+        "tool_execution_success": 0.4,
+        "tool_result_correctness": 0.4,
+        "final_response_correctness": 0.4,
+        "csv_correctness": 0.3333,
+        "csv_samples": 3,
+        "end_to_end_success": 0.4,
+        "avg_output_tokens": 2123.2,
+        "avg_latency_s": 142.92
+      },
+      "ta": {
+        "samples": 5,
+        "native_tool_call_rate": 0.2,
+        "tool_selection_accuracy": 0.2,
+        "argument_accuracy": 0.2,
+        "tool_execution_success": 0.2,
+        "tool_result_correctness": 0.2,
+        "final_response_correctness": 0.2,
+        "csv_correctness": 0.0,
+        "csv_samples": 3,
+        "end_to_end_success": 0.2,
+        "avg_output_tokens": 1963.2,
+        "avg_latency_s": 131.62
+      },
+      "tanglish": {
+        "samples": 5,
+        "native_tool_call_rate": 0.0,
+        "tool_selection_accuracy": 0.0,
+        "argument_accuracy": 0.0,
+        "tool_execution_success": 0.0,
+        "tool_result_correctness": 0.0,
+        "final_response_correctness": 0.0,
+        "csv_correctness": 0.0,
+        "csv_samples": 3,
+        "end_to_end_success": 0.0,
+        "avg_output_tokens": 2048.0,
+        "avg_latency_s": 141.0
+      }
+    },
+    "by_task": {
+      "T01": {
+        "samples": 3,
+        "native_tool_call_rate": 0.6667,
+        "tool_selection_accuracy": 0.6667,
+        "argument_accuracy": 0.6667,
+        "tool_execution_success": 0.6667,
+        "tool_result_correctness": 0.6667,
+        "final_response_correctness": 0.6667,
+        "csv_correctness": null,
+        "csv_samples": 0,
+        "end_to_end_success": 0.6667,
+        "avg_output_tokens": 1709.7,
+        "avg_latency_s": 106.16
+      },
+      "T02": {
+        "samples": 3,
+        "native_tool_call_rate": 0.0,
+        "tool_selection_accuracy": 0.0,
+        "argument_accuracy": 0.0,
+        "tool_execution_success": 0.0,
+        "tool_result_correctness": 0.0,
+        "final_response_correctness": 0.0,
+        "csv_correctness": 0.0,
+        "csv_samples": 3,
+        "end_to_end_success": 0.0,
+        "avg_output_tokens": 2048.0,
+        "avg_latency_s": 148.35
+      },
+      "T05": {
+        "samples": 3,
+        "native_tool_call_rate": 0.0,
+        "tool_selection_accuracy": 0.0,
+        "argument_accuracy": 0.0,
+        "tool_execution_success": 0.0,
+        "tool_result_correctness": 0.0,
+        "final_response_correctness": 0.0,
+        "csv_correctness": null,
+        "csv_samples": 0,
+        "end_to_end_success": 0.0,
+        "avg_output_tokens": 2048.0,
+        "avg_latency_s": 133.95
+      },
+      "T06": {
+        "samples": 3,
+        "native_tool_call_rate": 0.0,
+        "tool_selection_accuracy": 0.0,
+        "argument_accuracy": 0.0,
+        "tool_execution_success": 0.0,
+        "tool_result_correctness": 0.0,
+        "final_response_correctness": 0.0,
+        "csv_correctness": 0.0,
+        "csv_samples": 3,
+        "end_to_end_success": 0.0,
+        "avg_output_tokens": 2048.0,
+        "avg_latency_s": 127.86
+      },
+      "T07": {
+        "samples": 3,
+        "native_tool_call_rate": 0.3333,
+        "tool_selection_accuracy": 0.3333,
+        "argument_accuracy": 0.3333,
+        "tool_execution_success": 0.3333,
+        "tool_result_correctness": 0.3333,
+        "final_response_correctness": 0.3333,
+        "csv_correctness": 0.3333,
+        "csv_samples": 3,
+        "end_to_end_success": 0.3333,
+        "avg_output_tokens": 2370.3,
+        "avg_latency_s": 176.24
+      }
+    },
+    "failure_counts": {
+      "NO_TOOL_CALL": 12
+    },
+    "infrastructure_events": [],
+    "samples": [
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T01_en",
+        "task_id": "T01",
+        "language": "en",
+        "native_tool_call": true,
+        "tool_selection_ok": true,
+        "argument_ok": true,
+        "tool_exec_ok": true,
+        "tool_result_ok": true,
+        "final_response_ok": true,
+        "csv_ok": null,
+        "end_to_end_ok": true,
+        "output_tokens": 1457,
+        "total_time_s": 98.03,
+        "observed_tools": [
+          "query_sales"
+        ],
+        "failures": []
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T01_ta",
+        "task_id": "T01",
+        "language": "ta",
+        "native_tool_call": true,
+        "tool_selection_ok": true,
+        "argument_ok": true,
+        "tool_exec_ok": true,
+        "tool_result_ok": true,
+        "final_response_ok": true,
+        "csv_ok": null,
+        "end_to_end_ok": true,
+        "output_tokens": 1624,
+        "total_time_s": 96.86,
+        "observed_tools": [
+          "query_sales"
+        ],
+        "failures": []
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T01_tanglish",
+        "task_id": "T01",
+        "language": "tanglish",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "tool_result_ok": false,
+        "final_response_ok": false,
+        "csv_ok": null,
+        "end_to_end_ok": false,
+        "output_tokens": 2048,
+        "total_time_s": 123.6,
+        "observed_tools": [],
+        "failures": [
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T02_en",
+        "task_id": "T02",
+        "language": "en",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "tool_result_ok": false,
+        "final_response_ok": false,
+        "csv_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 2048,
+        "total_time_s": 151.19,
+        "observed_tools": [],
+        "failures": [
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T02_ta",
+        "task_id": "T02",
+        "language": "ta",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "tool_result_ok": false,
+        "final_response_ok": false,
+        "csv_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 2048,
+        "total_time_s": 154.66,
+        "observed_tools": [],
+        "failures": [
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T02_tanglish",
+        "task_id": "T02",
+        "language": "tanglish",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "tool_result_ok": false,
+        "final_response_ok": false,
+        "csv_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 2048,
+        "total_time_s": 139.21,
+        "observed_tools": [],
+        "failures": [
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T05_en",
+        "task_id": "T05",
+        "language": "en",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "tool_result_ok": false,
+        "final_response_ok": false,
+        "csv_ok": null,
+        "end_to_end_ok": false,
+        "output_tokens": 2048,
+        "total_time_s": 127.64,
+        "observed_tools": [],
+        "failures": [
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T05_ta",
+        "task_id": "T05",
+        "language": "ta",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "tool_result_ok": false,
+        "final_response_ok": false,
+        "csv_ok": null,
+        "end_to_end_ok": false,
+        "output_tokens": 2048,
+        "total_time_s": 140.54,
+        "observed_tools": [],
+        "failures": [
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T05_tanglish",
+        "task_id": "T05",
+        "language": "tanglish",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "tool_result_ok": false,
+        "final_response_ok": false,
+        "csv_ok": null,
+        "end_to_end_ok": false,
+        "output_tokens": 2048,
+        "total_time_s": 133.66,
+        "observed_tools": [],
+        "failures": [
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T06_en",
+        "task_id": "T06",
+        "language": "en",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "tool_result_ok": false,
+        "final_response_ok": false,
+        "csv_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 2048,
+        "total_time_s": 128.0,
+        "observed_tools": [],
+        "failures": [
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T06_ta",
+        "task_id": "T06",
+        "language": "ta",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "tool_result_ok": false,
+        "final_response_ok": false,
+        "csv_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 2048,
+        "total_time_s": 124.3,
+        "observed_tools": [],
+        "failures": [
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T06_tanglish",
+        "task_id": "T06",
+        "language": "tanglish",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "tool_result_ok": false,
+        "final_response_ok": false,
+        "csv_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 2048,
+        "total_time_s": 131.28,
+        "observed_tools": [],
+        "failures": [
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T07_en",
+        "task_id": "T07",
+        "language": "en",
+        "native_tool_call": true,
+        "tool_selection_ok": true,
+        "argument_ok": true,
+        "tool_exec_ok": true,
+        "tool_result_ok": true,
+        "final_response_ok": true,
+        "csv_ok": true,
+        "end_to_end_ok": true,
+        "output_tokens": 3015,
+        "total_time_s": 209.74,
+        "observed_tools": [
+          "query_sales",
+          "export_csv"
+        ],
+        "failures": []
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T07_ta",
+        "task_id": "T07",
+        "language": "ta",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "tool_result_ok": false,
+        "final_response_ok": false,
+        "csv_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 2048,
+        "total_time_s": 141.74,
+        "observed_tools": [],
+        "failures": [
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "A_2048",
+        "max_tokens": 2048,
+        "scenario_id": "T07_tanglish",
+        "task_id": "T07",
+        "language": "tanglish",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "tool_result_ok": false,
+        "final_response_ok": false,
+        "csv_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 2048,
+        "total_time_s": 177.24,
+        "observed_tools": [],
+        "failures": [
+          "NO_TOOL_CALL"
+        ]
+      }
+    ]
+  },
+  "config_b": {
+    "config": "B_4096",
+    "max_tokens": 4096,
+    "overall": {
+      "samples": 15,
+      "native_tool_call_rate": 0.8667,
+      "tool_selection_accuracy": 0.4667,
+      "argument_accuracy": 0.5333,
+      "tool_execution_success": 0.7333,
+      "tool_result_correctness": 0.6,
+      "final_response_correctness": 0.7333,
+      "csv_correctness": 0.5556,
+      "csv_samples": 9,
+      "end_to_end_success": 0.3333,
+      "avg_output_tokens": 3848.1,
+      "avg_latency_s": 315.32
+    },
+    "by_language": {
+      "en": {
+        "samples": 5,
+        "native_tool_call_rate": 0.8,
+        "tool_selection_accuracy": 0.8,
+        "argument_accuracy": 0.6,
+        "tool_execution_success": 0.8,
+        "tool_result_correctness": 0.8,
+        "final_response_correctness": 0.8,
+        "csv_correctness": 0.6667,
+        "csv_samples": 3,
+        "end_to_end_success": 0.6,
+        "avg_output_tokens": 2874.0,
+        "avg_latency_s": 233.97
+      },
+      "ta": {
+        "samples": 5,
+        "native_tool_call_rate": 1.0,
+        "tool_selection_accuracy": 0.4,
+        "argument_accuracy": 0.8,
+        "tool_execution_success": 0.8,
+        "tool_result_correctness": 0.8,
+        "final_response_correctness": 1.0,
+        "csv_correctness": 0.6667,
+        "csv_samples": 3,
+        "end_to_end_success": 0.4,
+        "avg_output_tokens": 4067.6,
+        "avg_latency_s": 342.39
+      },
+      "tanglish": {
+        "samples": 5,
+        "native_tool_call_rate": 0.8,
+        "tool_selection_accuracy": 0.2,
+        "argument_accuracy": 0.2,
+        "tool_execution_success": 0.6,
+        "tool_result_correctness": 0.2,
+        "final_response_correctness": 0.4,
+        "csv_correctness": 0.3333,
+        "csv_samples": 3,
+        "end_to_end_success": 0.0,
+        "avg_output_tokens": 4602.6,
+        "avg_latency_s": 369.61
+      }
+    },
+    "by_task": {
+      "T01": {
+        "samples": 3,
+        "native_tool_call_rate": 1.0,
+        "tool_selection_accuracy": 0.6667,
+        "argument_accuracy": 0.6667,
+        "tool_execution_success": 0.6667,
+        "tool_result_correctness": 0.6667,
+        "final_response_correctness": 0.6667,
+        "csv_correctness": null,
+        "csv_samples": 0,
+        "end_to_end_success": 0.6667,
+        "avg_output_tokens": 2734.0,
+        "avg_latency_s": 184.4
+      },
+      "T02": {
+        "samples": 3,
+        "native_tool_call_rate": 1.0,
+        "tool_selection_accuracy": 0.3333,
+        "argument_accuracy": 1.0,
+        "tool_execution_success": 1.0,
+        "tool_result_correctness": 1.0,
+        "final_response_correctness": 1.0,
+        "csv_correctness": 1.0,
+        "csv_samples": 3,
+        "end_to_end_success": 0.3333,
+        "avg_output_tokens": 3696.0,
+        "avg_latency_s": 283.85
+      },
+      "T05": {
+        "samples": 3,
+        "native_tool_call_rate": 1.0,
+        "tool_selection_accuracy": 0.3333,
+        "argument_accuracy": 0.3333,
+        "tool_execution_success": 1.0,
+        "tool_result_correctness": 0.6667,
+        "final_response_correctness": 0.6667,
+        "csv_correctness": null,
+        "csv_samples": 0,
+        "end_to_end_success": 0.0,
+        "avg_output_tokens": 4666.0,
+        "avg_latency_s": 390.35
+      },
+      "T06": {
+        "samples": 3,
+        "native_tool_call_rate": 0.3333,
+        "tool_selection_accuracy": 0.0,
+        "argument_accuracy": 0.0,
+        "tool_execution_success": 0.0,
+        "tool_result_correctness": 0.0,
+        "final_response_correctness": 0.3333,
+        "csv_correctness": 0.0,
+        "csv_samples": 3,
+        "end_to_end_success": 0.0,
+        "avg_output_tokens": 4651.0,
+        "avg_latency_s": 430.49
+      },
+      "T07": {
+        "samples": 3,
+        "native_tool_call_rate": 1.0,
+        "tool_selection_accuracy": 1.0,
+        "argument_accuracy": 0.6667,
+        "tool_execution_success": 1.0,
+        "tool_result_correctness": 0.6667,
+        "final_response_correctness": 1.0,
+        "csv_correctness": 0.6667,
+        "csv_samples": 3,
+        "end_to_end_success": 0.6667,
+        "avg_output_tokens": 3493.3,
+        "avg_latency_s": 287.52
+      }
+    },
+    "failure_counts": {
+      "HALLUCINATED_PARAMETER": 1,
+      "INCORRECT_FINAL_STATE": 3,
+      "INCORRECT_RESULT": 2,
+      "MISSING_ARGUMENT": 2,
+      "NO_TOOL_CALL": 2,
+      "TOOL_EXECUTION_ERROR": 2,
+      "WRONG_ARGUMENT": 4,
+      "WRONG_TOOL": 6
+    },
+    "infrastructure_events": [
+      {
+        "log_file": "logs\\diag_v2_b_4096\\2026-12-22T07-05-08-00-00_task_9oRmeY5nbwUkEjVk94r8jA.eval",
+        "status": "started"
+      },
+      {
+        "log_file": "logs\\diag_v2_b_4096\\2026-12-22T07-38-09-00-00_task_h9ttY2QGf5jy9MhKvgwMwh.eval",
+        "status": "started"
+      },
+      {
+        "log_file": "logs\\diag_v2_b_4096\\2026-12-22T07-41-06-00-00_task_RArd862RdgPm2ZJu4iWvFh.eval",
+        "status": "started"
+      },
+      {
+        "log_file": "logs\\diag_v2_b_4096\\2026-12-22T08-26-43-00-00_task_PM85riEF5TMXJVBJBW2fVj.eval",
+        "status": "started"
+      }
+    ],
+    "samples": [
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T01_en",
+        "task_id": "T01",
+        "language": "en",
+        "native_tool_call": true,
+        "tool_selection_ok": true,
+        "argument_ok": true,
+        "tool_exec_ok": true,
+        "tool_result_ok": true,
+        "final_response_ok": true,
+        "csv_ok": null,
+        "end_to_end_ok": true,
+        "output_tokens": 1457,
+        "total_time_s": 93.97,
+        "observed_tools": [
+          "query_sales"
+        ],
+        "failures": []
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T01_ta",
+        "task_id": "T01",
+        "language": "ta",
+        "native_tool_call": true,
+        "tool_selection_ok": true,
+        "argument_ok": true,
+        "tool_exec_ok": true,
+        "tool_result_ok": true,
+        "final_response_ok": true,
+        "csv_ok": null,
+        "end_to_end_ok": true,
+        "output_tokens": 1624,
+        "total_time_s": 106.47,
+        "observed_tools": [
+          "query_sales"
+        ],
+        "failures": []
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T01_tanglish",
+        "task_id": "T01",
+        "language": "tanglish",
+        "native_tool_call": true,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "tool_result_ok": false,
+        "final_response_ok": false,
+        "csv_ok": null,
+        "end_to_end_ok": false,
+        "output_tokens": 5121,
+        "total_time_s": 352.75,
+        "observed_tools": [
+          "query_sales",
+          "export_csv"
+        ],
+        "failures": [
+          "MISSING_ARGUMENT",
+          "TOOL_EXECUTION_ERROR",
+          "WRONG_TOOL"
+        ]
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T02_en",
+        "task_id": "T02",
+        "language": "en",
+        "native_tool_call": true,
+        "tool_selection_ok": true,
+        "argument_ok": true,
+        "tool_exec_ok": true,
+        "tool_result_ok": true,
+        "final_response_ok": true,
+        "csv_ok": true,
+        "end_to_end_ok": true,
+        "output_tokens": 2835,
+        "total_time_s": 214.63,
+        "observed_tools": [
+          "query_sales",
+          "export_csv"
+        ],
+        "failures": []
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T02_ta",
+        "task_id": "T02",
+        "language": "ta",
+        "native_tool_call": true,
+        "tool_selection_ok": false,
+        "argument_ok": true,
+        "tool_exec_ok": true,
+        "tool_result_ok": true,
+        "final_response_ok": true,
+        "csv_ok": true,
+        "end_to_end_ok": false,
+        "output_tokens": 4064,
+        "total_time_s": 304.86,
+        "observed_tools": [
+          "query_sales",
+          "query_sales",
+          "export_csv"
+        ],
+        "failures": [
+          "WRONG_TOOL"
+        ]
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T02_tanglish",
+        "task_id": "T02",
+        "language": "tanglish",
+        "native_tool_call": true,
+        "tool_selection_ok": false,
+        "argument_ok": true,
+        "tool_exec_ok": true,
+        "tool_result_ok": true,
+        "final_response_ok": true,
+        "csv_ok": true,
+        "end_to_end_ok": false,
+        "output_tokens": 4189,
+        "total_time_s": 332.05,
+        "observed_tools": [
+          "query_sales",
+          "query_sales",
+          "export_csv"
+        ],
+        "failures": [
+          "WRONG_TOOL"
+        ]
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T05_en",
+        "task_id": "T05",
+        "language": "en",
+        "native_tool_call": true,
+        "tool_selection_ok": true,
+        "argument_ok": false,
+        "tool_exec_ok": true,
+        "tool_result_ok": true,
+        "final_response_ok": true,
+        "csv_ok": null,
+        "end_to_end_ok": false,
+        "output_tokens": 3508,
+        "total_time_s": 305.34,
+        "observed_tools": [
+          "query_sales",
+          "calculator"
+        ],
+        "failures": [
+          "WRONG_ARGUMENT"
+        ]
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T05_ta",
+        "task_id": "T05",
+        "language": "ta",
+        "native_tool_call": true,
+        "tool_selection_ok": false,
+        "argument_ok": true,
+        "tool_exec_ok": true,
+        "tool_result_ok": true,
+        "final_response_ok": true,
+        "csv_ok": null,
+        "end_to_end_ok": false,
+        "output_tokens": 4666,
+        "total_time_s": 390.35,
+        "observed_tools": [
+          "query_sales",
+          "calculator",
+          "export_csv"
+        ],
+        "failures": [
+          "INCORRECT_FINAL_STATE",
+          "WRONG_TOOL"
+        ]
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T05_tanglish",
+        "task_id": "T05",
+        "language": "tanglish",
+        "native_tool_call": true,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": true,
+        "tool_result_ok": false,
+        "final_response_ok": false,
+        "csv_ok": null,
+        "end_to_end_ok": false,
+        "output_tokens": 5824,
+        "total_time_s": 475.37,
+        "observed_tools": [
+          "query_sales"
+        ],
+        "failures": [
+          "INCORRECT_RESULT",
+          "WRONG_ARGUMENT",
+          "WRONG_TOOL"
+        ]
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T06_en",
+        "task_id": "T06",
+        "language": "en",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "tool_result_ok": false,
+        "final_response_ok": false,
+        "csv_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 4096,
+        "total_time_s": 357.85,
+        "observed_tools": [],
+        "failures": [
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T06_ta",
+        "task_id": "T06",
+        "language": "ta",
+        "native_tool_call": true,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "tool_result_ok": false,
+        "final_response_ok": true,
+        "csv_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 5965,
+        "total_time_s": 572.51,
+        "observed_tools": [
+          "query_sales",
+          "query_sales",
+          "export_csv",
+          "query_sales",
+          "export_csv"
+        ],
+        "failures": [
+          "HALLUCINATED_PARAMETER",
+          "INCORRECT_FINAL_STATE",
+          "MISSING_ARGUMENT",
+          "TOOL_EXECUTION_ERROR",
+          "WRONG_ARGUMENT",
+          "WRONG_TOOL"
+        ]
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T06_tanglish",
+        "task_id": "T06",
+        "language": "tanglish",
+        "native_tool_call": false,
+        "tool_selection_ok": false,
+        "argument_ok": false,
+        "tool_exec_ok": false,
+        "tool_result_ok": false,
+        "final_response_ok": false,
+        "csv_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 3892,
+        "total_time_s": 361.12,
+        "observed_tools": [],
+        "failures": [
+          "NO_TOOL_CALL"
+        ]
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T07_en",
+        "task_id": "T07",
+        "language": "en",
+        "native_tool_call": true,
+        "tool_selection_ok": true,
+        "argument_ok": true,
+        "tool_exec_ok": true,
+        "tool_result_ok": true,
+        "final_response_ok": true,
+        "csv_ok": true,
+        "end_to_end_ok": true,
+        "output_tokens": 2474,
+        "total_time_s": 198.06,
+        "observed_tools": [
+          "query_sales",
+          "export_csv"
+        ],
+        "failures": []
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T07_ta",
+        "task_id": "T07",
+        "language": "ta",
+        "native_tool_call": true,
+        "tool_selection_ok": true,
+        "argument_ok": true,
+        "tool_exec_ok": true,
+        "tool_result_ok": true,
+        "final_response_ok": true,
+        "csv_ok": true,
+        "end_to_end_ok": true,
+        "output_tokens": 4019,
+        "total_time_s": 337.74,
+        "observed_tools": [
+          "query_sales",
+          "export_csv"
+        ],
+        "failures": []
+      },
+      {
+        "config": "B_4096",
+        "max_tokens": 4096,
+        "scenario_id": "T07_tanglish",
+        "task_id": "T07",
+        "language": "tanglish",
+        "native_tool_call": true,
+        "tool_selection_ok": true,
+        "argument_ok": false,
+        "tool_exec_ok": true,
+        "tool_result_ok": false,
+        "final_response_ok": true,
+        "csv_ok": false,
+        "end_to_end_ok": false,
+        "output_tokens": 3987,
+        "total_time_s": 326.76,
+        "observed_tools": [
+          "query_sales",
+          "export_csv"
+        ],
+        "failures": [
+          "INCORRECT_FINAL_STATE",
+          "INCORRECT_RESULT",
+          "WRONG_ARGUMENT"
+        ]
+      }
+    ]
+  }
+}

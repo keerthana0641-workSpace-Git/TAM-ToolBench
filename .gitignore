@@ -1,0 +1,25 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Inspect AI logs & benchmark outputs
+logs/
+outputs/
+*.eval
+
+# Secrets & environment
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary files
+*.tmp
+*.bak
+
+# OS / IDE
+.DS_Store
+Thumbs.db
